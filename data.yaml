@@ -1,0 +1,51 @@
+# YOLOv8 Dataset Configuration for Warehouse Box Detection
+# This file tells YOLOv8 where to find your training data and what classes to detect
+
+# IMPORTANT: Update these paths to match your setup
+# Use absolute paths (full path from root) or relative paths from this file's location
+
+# Base path to dataset (can be absolute or relative)
+path: dataset  # Relative to this file: warehouse_box_detection/dataset/
+
+# Paths to train/val/test image folders (relative to 'path' above)
+train: images/train  # Training images location
+val: images/val      # Validation images location
+test: images/test    # Test images location (optional)
+
+# Class definitions
+nc: 1           # Number of classes (we only detect 'box')
+names: ['box']  # Class names (must match the class IDs in your label files)
+
+# How label files work:
+# Each image (e.g., image1.jpg) has a corresponding label file (image1.txt)
+# Label file format (one line per box):
+#   class_id x_center y_center width height
+#
+# Where:
+#   - class_id: 0 (for 'box', since it's the first/only class)
+#   - x_center, y_center: Center of box (0.0 to 1.0, normalized by image width/height)
+#   - width, height: Box dimensions (0.0 to 1.0, normalized by image width/height)
+#
+# Example line in label file:
+#   0 0.5 0.5 0.3 0.4
+#   This means: box at center (50%, 50%) with width=30% and height=40% of image
+
+# If you have multiple box types, you can add more classes:
+# nc: 3
+# names: ['cardboard_box', 'plastic_crate', 'pallet']
+
+# Advanced settings (optional, uncomment to use)
+# These are automatically set to good defaults by YOLOv8
+
+# Data augmentation (applied during training to create variations)
+# hsv_h: 0.015  # Hue variation
+# hsv_s: 0.7    # Saturation variation
+# hsv_v: 0.4    # Value (brightness) variation
+# degrees: 0.0  # Rotation (+/- degrees)
+# translate: 0.1  # Translation (+/- fraction)
+# scale: 0.5    # Scale (+/- gain)
+# shear: 0.0    # Shear (+/- degrees)
+# perspective: 0.0  # Perspective distortion
+# flipud: 0.0   # Vertical flip probability
+# fliplr: 0.5   # Horizontal flip probability (50% chance)
+# mosaic: 1.0   # Mosaic augmentation probability

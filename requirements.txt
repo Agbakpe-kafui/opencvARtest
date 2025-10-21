@@ -1,0 +1,16 @@
+# Core ML libraries
+ultralytics>=8.0.0    # YOLOv8 framework
+opencv-python>=4.8.0  # Image processing
+torch>=2.0.0          # PyTorch (deep learning framework)
+torchvision>=0.15.0   # PyTorch vision utilities
+
+# Data handling
+numpy>=1.24.0         # Numerical operations
+pillow>=10.0.0        # Image loading/saving
+pandas>=2.0.0         # Data analysis (for tracking results)
+
+# Visualization
+matplotlib>=3.7.0     # Plotting and visualization
+
+# Roboflow (for pretrained models and dataset management)
+roboflow              # Roboflow API client and pretrained models
